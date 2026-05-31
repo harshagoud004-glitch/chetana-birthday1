@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Bujji</title>
+
+<style>
+
+body{
+    background:black;
+    color:#00ff00;
+    font-family:Consolas,monospace;
+    padding:30px;
+    font-size:24px;
+}
+
+img{
+    width:250px;
+    border-radius:15px;
+    margin-top:20px;
+    box-shadow:0 0 20px #00ff00;
+}
+
+#typing{
+    white-space:pre-line;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>🎂 Birthday Terminal 🎂</h2>
+
+<div id="typing"></div>
+
+<img src="chetana.jpg.jpeg" alt="Chetana">
+
+<script>
+
+const text = `
+> Booting Birthday System...
+
+Loading Happiness ███████ 100%
+
+Loading Success ███████ 100%
+
+Loading Love ███████ 100%
+
+User Detected: CHETANA
+
+Age: 18
+
+Status: AMAZING
+
+━━━━━━━━━━━━━━━━━━━
+
+✨ HAPPY 18TH BIRTHDAY CHETANA ✨
+
+━━━━━━━━━━━━━━━━━━━
+
+Today is your day. 🎂
+
+May your smile always shine brighter
+than the stars. ✨
+
+May every dream you have become reality.
+
+May happiness follow you wherever
+you go. ❤️
+
+May success and good memories
+fill every chapter of your life.
+
+━━━━━━━━━━━━━━━━━━━
+
+QUOTE OF THE DAY
+
+"Believe in yourself,
+because you are capable of
+amazing things."
+
+━━━━━━━━━━━━━━━━━━━
+
+Keep Smiling 😊
+
+Keep Shining 🌟
+
+Keep Being Awesome 💚
+
+━━━━━━━━━━━━━━━━━━━
+
+🎉 HAPPY BIRTHDAY 🎉
+`;
+
+let i = 0;
+
+function type(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(type,40);
+    }
+}
+
+type();
+
+</script>
+
+</body>
+</html>
